@@ -166,8 +166,8 @@ dig TXT _dmarc.example.com +short
 
 ### 3.2 Ruta en Google Maps
 
-Ruta de 7 días con transporte y paradas, ida y vuelta desde `[TU CIUDAD]`.
-🔗 `[PEGA AQUÍ EL ENLACE DE MAPS]`
+Ruta de 7 días con transporte y paradas, ida y vuelta desde `Santa Coloma de Gramenet`.
+`https://maps.app.goo.gl/2nobBbBvmZkk5JbBA`
 
 <!-- CAPTURA 9 -->
 
