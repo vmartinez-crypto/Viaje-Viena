@@ -289,7 +289,7 @@ Activa en mi cuenta (myaccount.google.com → Seguridad → Verificación en dos
 
 ---
 
-## ❓ Pregunta: compartir con «cualquiera que tenga el enlace» o con personas concretas
+## Pregunta: compartir con «cualquiera que tenga el enlace» o con personas concretas
 
 - **Cualquiera con el enlace:** cualquier persona que tenga la URL puede abrir el documento sin identificarse, y el enlace se puede reenviar sin que yo lo sepa.
 - **Personas concretas:** solo entran las cuentas que he añadido, tienen que iniciar sesión, puedo dar un permiso distinto a cada una y puedo revocarlo en cualquier momento.
@@ -298,7 +298,7 @@ Activa en mi cuenta (myaccount.google.com → Seguridad → Verificación en dos
 
 ---
 
-## ✅ Cómo sé que lo he hecho bien
+## Cómo sé que lo he hecho bien
 
 - [ ] La etiqueta `institut` es verde y los cinco filtros clasifican un mensaje de prueba.
 - [ ] Un mensaje enviado de un compte al otro llega con la etiqueta correcta.
