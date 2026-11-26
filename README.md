@@ -1,5 +1,5 @@
 # Viaje-Viena
-# 🎻 P5.1 · Organizo un viaje a Viena con Google
+# P5.1 · Organizo un viaje a Viena con Google
 
 Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y violín) / 30 % entretenimiento**, organizado con Gmail, Google Calendar, Google Maps y Google Sheets, con un presupuesto máximo de **1.500 €**.
 
@@ -9,7 +9,7 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 
 ---
 
-## 🔗 Enlaces
+## Enlaces
 
 | Recurso | Enlace |
 |---|---|
@@ -150,16 +150,16 @@ dig TXT _dmarc.example.com +short
 
 | Día | Fecha | Parada | Tipo | Coste est. |
 |---|---|---|---|---|
-| 1 | Lun 15/02 | Llegada, check-in y **Monumento a Johann Strauss** (el violinista dorado), Stadtpark | 🎻 Música | 0 € |
-| 2 | Mar 16/02 | **Haus der Musik** (museo sonoro interactivo) | 🎻 Música | 16 € |
-| 2 | Mar 16/02 | **Mozarthaus Vienna** (casa de Mozart) | 🎻 Música | 14 € |
-| 3 | Mié 17/02 | **Naschmarkt y paseo por el Ring** | 🎡 Entretenimiento | 0 € |
-| 3 | Mié 17/02 | **Concierto de violín y piano, Musikverein (Sala Dorada)** | 🎻 Música | 55 € |
-| 4 | Jue 18/02 | **Concierto Mozart & Strauss, Palacio de Schönbrunn** | 🎻 Música | 60 € |
-| 5 | Vie 19/02 | **Zentralfriedhof**: tumbas honoríficas de Beethoven, Schubert y Brahms | 🎻 Música | 0 € |
-| 5 | Vie 19/02 | **Prater y Riesenrad** (noria histórica) | 🎡 Entretenimiento | 15 € |
-| 6 | Sáb 20/02 | **Recital de piano, Konzerthaus** | 🎻 Música | 40 € |
-| 6 | Sáb 20/02 | **⚠️ El Restaurante Mejor Valorado de Viena: `[NOMBRE SEGÚN TRIPADVISOR]`** | 🎡 Entretenimiento | 100 € |
+| 1 | Lun 15/02 | Llegada, check-in y **Monumento a Johann Strauss** (el violinista dorado), Stadtpark | Música | 0 € |
+| 2 | Mar 16/02 | **Haus der Musik** (museo sonoro interactivo) | Música | 16 € |
+| 2 | Mar 16/02 | **Mozarthaus Vienna** (casa de Mozart) | Música | 14 € |
+| 3 | Mié 17/02 | **Naschmarkt y paseo por el Ring** | Entretenimiento | 0 € |
+| 3 | Mié 17/02 | **Concierto de violín y piano, Musikverein (Sala Dorada)** | Música | 55 € |
+| 4 | Jue 18/02 | **Concierto Mozart & Strauss, Palacio de Schönbrunn** | Música | 60 € |
+| 5 | Vie 19/02 | **Zentralfriedhof**: tumbas honoríficas de Beethoven, Schubert y Brahms | Música | 0 € |
+| 5 | Vie 19/02 | **Prater y Riesenrad** (noria histórica) | Entretenimiento | 15 € |
+| 6 | Sáb 20/02 | **Recital de piano, Konzerthaus** | Música | 40 € |
+| 6 | Sáb 20/02 | **El Restaurante Mejor Valorado de Viena: `[NOMBRE SEGÚN TRIPADVISOR]`** | Entretenimiento | 100 € |
 | 7 | Dom 21/02 | Mañana libre (partituras y souvenirs) y vuelo de regreso | — | — |
 
 **Reparto:** 7 paradas de música (70 %) + 3 de entretenimiento (30 %) = 10 paradas.
@@ -196,7 +196,7 @@ Ruta de 7 días con transporte y paradas, ida y vuelta desde `[TU CIUDAD]`.
 En las configuraciones en español/catalán el separador de argumentos es el punto y coma (`;`); en inglés es la coma.
 
 La hoja está compartida con el profesorado con permiso de **Lector**.
-🔗 `[PEGA AQUÍ EL ENLACE DE SHEETS]`
+ `[PEGA AQUÍ EL ENLACE DE SHEETS]`
 
 <!-- CAPTURA 10 -->
 <!-- CAPTURA 11 -->
