@@ -1,1 +1,309 @@
 # Viaje-Viena
+# 🎻 P5.1 · Organizo un viaje a Viena con Google
+
+Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y violín) / 30 % entretenimiento**, organizado con Gmail, Google Calendar, Google Maps y Google Sheets, con un presupuesto máximo de **1.500 €**.
+
+- **Fechas:** lunes 15 – domingo 21 de febrero de 2027 (7 días, 6 noches)
+- **Ruta:** ida y vuelta desde `[TU CIUDAD]`
+- **Presupuesto:** 1.500 € (transporte, alojamiento, comida, entradas e imprevistos)
+
+---
+
+## 🔗 Enlaces
+
+| Recurso | Enlace |
+|---|---|
+| Ruta en Google Maps | `[PEGA AQUÍ EL ENLACE DE MAPS]` |
+| Hoja de cálculo del presupuesto | `[PEGA AQUÍ EL ENLACE DE SHEETS]` |
+| Calendario `CALENDARI_NOM_COGNOMS` | `[PEGA AQUÍ EL ENLACE O DEJA SOLO LA CAPTURA]` |
+
+---
+
+## Fase 1: El correo
+
+### 1.1 Seis herramientas de Google
+
+| Herramienta | Propósito | Target (público) |
+|---|---|---|
+| Gmail | Correo electrónico web con etiquetas y filtros | Particulares y empresas |
+| Google Calendar | Agenda, eventos, invitaciones y recordatorios | Particulares y equipos |
+| Google Maps | Rutas, lugares y navegación | Viajeros y conductores |
+| Google Sheets | Hojas de cálculo colaborativas con fórmulas | Estudiantes, finanzas, equipos |
+| Google Drive | Almacenamiento y compartición de archivos | Todo tipo de usuarios |
+| Google Tasks | Listas de tareas con fechas límite | Quien organiza proyectos o viajes |
+
+### 1.2 Diferencia entre IMAP y POP3
+
+1. **POP3** descarga los correos al dispositivo y normalmente los borra del servidor.
+2. **IMAP** deja los correos en el servidor y solo los sincroniza con cada dispositivo.
+3. Con IMAP, leer, borrar o mover un correo se refleja en todos los dispositivos.
+4. Con POP3, cada dispositivo guarda su propia copia y no se sincronizan los cambios.
+5. IMAP es mejor si usas varios dispositivos; POP3 solo si quieres guardar el correo en local.
+
+### 1.3 Etiqueta `institut` (verde)
+
+Gmail → Configuración ⚙️ → Ver toda la configuración → **Etiquetas** → Crear etiqueta nueva → `institut` → color **verde**.
+
+<!-- CAPTURA 1 -->
+
+### 1.4 Los cinco filtros
+
+| # | Criterio | Acción |
+|---|---|---|
+| 1 | Contiene la palabra `puig` | Aplicar etiqueta **institut** |
+| 2 | Contiene la palabra `publicitat` | Aplicar etiqueta **promocions** y **omitir la bandeja de entrada** |
+| 3 | De: `profesor1@...` | Marcar como **importante** |
+| 4 | De: `profesor2@...` | Marcar como **importante** |
+| 5 | `[Tu quinto filtro, p. ej. un asunto con "viaje"]` | `[Etiqueta o acción]` |
+
+<!-- CAPTURA 2 -->
+
+### 1.5 Respuesta automática de vacaciones
+
+Configuración → General → **Respuesta automática de vacaciones** → Activada.
+Asunto/mensaje: **«Estic de vacances!»**
+
+<!-- CAPTURA 3 -->
+
+---
+
+## Fase 2: Comprobar el acceso
+
+### 2.1 Acceso IMAP y parámetros de cada servicio
+
+Configuración → **Reenvío y correo POP/IMAP** → Acceso IMAP: **Habilitar**.
+
+<!-- CAPTURA 4 -->
+
+| Servicio | Servidor | Puerto | Seguridad |
+|---|---|---|---|
+| IMAP (entrada) | `imap.gmail.com` | 993 | SSL/TLS |
+| POP3 (entrada) | `pop.gmail.com` | 995 | SSL/TLS |
+| SMTP (salida) | `smtp.gmail.com` | 465 / 587 | SSL/TLS / STARTTLS |
+
+### 2.2 Prueba entre dos cuentas
+
+1. Dos sesiones abiertas (dos perfiles de navegador o una ventana de incógnito).
+2. Envío un mensaje de la cuenta A a la cuenta B (con la palabra `puig` para activar el filtro).
+3. El mensaje llega a B con la etiqueta **institut**.
+4. B responde y la respuesta llega a A.
+
+<!-- CAPTURA 5 -->
+<!-- CAPTURA 6 -->
+<!-- CAPTURA 7 -->
+
+### 2.3 Cabeceras: SPF, DKIM y DMARC
+
+En un mensaje recibido: ⋮ → **Mostrar original**. Gmail muestra:
+
+```
+SPF:   PASS
+DKIM:  PASS
+DMARC: PASS
+```
+
+En el texto de las cabeceras aparecen líneas como `Received-SPF: pass ...` y `Authentication-Results: ... spf=pass ... dkim=pass ... dmarc=pass`.
+
+| Registro | Qué dice |
+|---|---|
+| **SPF** | Lista de servidores autorizados a enviar correo en nombre del dominio. Si el servidor emisor no está en la lista, el mensaje es sospechoso. |
+| **DKIM** | Firma digital del mensaje. El receptor la verifica con la clave pública publicada en el DNS y así sabe que el correo no se ha modificado y viene del dominio. |
+| **DMARC** | Política que dice qué hacer si SPF o DKIM fallan (`none`, `quarantine` o `reject`) y a dónde enviar los informes. |
+
+Ejemplo de cómo son estos registros TXT en el DNS (dominio ficticio):
+
+```dns
+example.com.                      IN TXT "v=spf1 include:_spf.google.com ~all"
+selector._domainkey.example.com.  IN TXT "v=DKIM1; k=rsa; p=<clave-publica>"
+_dmarc.example.com.               IN TXT "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
+```
+
+Comandos opcionales para consultarlos desde la terminal:
+
+```bash
+dig TXT example.com +short
+dig TXT _dmarc.example.com +short
+```
+
+<!-- CAPTURA 8 -->
+
+### 2.4 Lista de pruebas del correo
+
+| # | Prueba | Resultado esperado | ¿OK? |
+|---|---|---|---|
+| 1 | Enviar correo con la palabra `puig` | Llega con etiqueta `institut` | ⬜ |
+| 2 | Enviar correo con la palabra `publicitat` | Va a `promocions` sin pasar por la bandeja de entrada | ⬜ |
+| 3 | Enviar correo desde el profesor 1 (o simulado) | Se marca como importante | ⬜ |
+| 4 | Enviar correo desde el profesor 2 (o simulado) | Se marca como importante | ⬜ |
+| 5 | Probar el quinto filtro | Se aplica la acción configurada | ⬜ |
+| 6 | Etiqueta `institut` | Se ve en verde | ⬜ |
+| 7 | Respuesta automática activa | El remitente recibe «Estic de vacances!» | ⬜ |
+| 8 | Responder un mensaje | La respuesta llega a la otra cuenta | ⬜ |
+| 9 | Acceso IMAP | Aparece habilitado | ⬜ |
+| 10 | Mostrar original | SPF, DKIM y DMARC en PASS | ⬜ |
+
+---
+
+## Fase 3: El viaje
+
+### 3.1 Itinerario y paradas (70 % música / 30 % entretenimiento)
+
+| Día | Fecha | Parada | Tipo | Coste est. |
+|---|---|---|---|---|
+| 1 | Lun 15/02 | Llegada, check-in y **Monumento a Johann Strauss** (el violinista dorado), Stadtpark | 🎻 Música | 0 € |
+| 2 | Mar 16/02 | **Haus der Musik** (museo sonoro interactivo) | 🎻 Música | 16 € |
+| 2 | Mar 16/02 | **Mozarthaus Vienna** (casa de Mozart) | 🎻 Música | 14 € |
+| 3 | Mié 17/02 | **Naschmarkt y paseo por el Ring** | 🎡 Entretenimiento | 0 € |
+| 3 | Mié 17/02 | **Concierto de violín y piano, Musikverein (Sala Dorada)** | 🎻 Música | 55 € |
+| 4 | Jue 18/02 | **Concierto Mozart & Strauss, Palacio de Schönbrunn** | 🎻 Música | 60 € |
+| 5 | Vie 19/02 | **Zentralfriedhof**: tumbas honoríficas de Beethoven, Schubert y Brahms | 🎻 Música | 0 € |
+| 5 | Vie 19/02 | **Prater y Riesenrad** (noria histórica) | 🎡 Entretenimiento | 15 € |
+| 6 | Sáb 20/02 | **Recital de piano, Konzerthaus** | 🎻 Música | 40 € |
+| 6 | Sáb 20/02 | **⚠️ El Restaurante Mejor Valorado de Viena: `[NOMBRE SEGÚN TRIPADVISOR]`** | 🎡 Entretenimiento | 100 € |
+| 7 | Dom 21/02 | Mañana libre (partituras y souvenirs) y vuelo de regreso | — | — |
+
+**Reparto:** 7 paradas de música (70 %) + 3 de entretenimiento (30 %) = 10 paradas.
+
+### 3.2 Ruta en Google Maps
+
+Ruta de 7 días con transporte y paradas, ida y vuelta desde `[TU CIUDAD]`.
+🔗 `[PEGA AQUÍ EL ENLACE DE MAPS]`
+
+<!-- CAPTURA 9 -->
+
+### 3.3 Presupuesto en Google Sheets
+
+| | A | B |
+|---|---|---|
+| 1 | **Concepto** | **Importe (€)** |
+| 2 | Transporte (vuelos, aeropuerto y abono semanal) | 280 |
+| 3 | Alojamiento (6 noches × 90 €) | 540 |
+| 4 | Comida (7 días × 40 € + restaurante top 100 €) | 380 |
+| 5 | Entradas y actividades | 200 |
+| 6 | Imprevistos | 80 |
+| 7 | **TOTAL** | `=SUM(B2:B6)` → **1.480 €** |
+| 8 | ¿Cabe en el presupuesto? | `=IF(B7<=1500; "Dentro del presupuesto"; "T'has passat")` |
+| 9 | Dinero restante | `=1500-B7` → **20 €** |
+
+> Los importes son estimaciones de precios medios.
+
+**La función `IF` en una línea:** tiene tres partes: una condición, qué pasa si es cierta y qué pasa si no. Aquí comprueba si el total supera los 1.500 €.
+
+```
+=IF(B7<=1500; "Dentro del presupuesto"; "T'has passat")
+```
+
+En las configuraciones en español/catalán el separador de argumentos es el punto y coma (`;`); en inglés es la coma.
+
+La hoja está compartida con el profesorado con permiso de **Lector**.
+🔗 `[PEGA AQUÍ EL ENLACE DE SHEETS]`
+
+<!-- CAPTURA 10 -->
+<!-- CAPTURA 11 -->
+<!-- CAPTURA 12 -->
+
+### 3.4 Calendario `CALENDARI_NOM_COGNOMS`
+
+Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un evento por día:
+
+| Día | Evento | Lugar | Actividades |
+|---|---|---|---|
+| 1 | Llegada y Strauss | Stadtpark, Viena | Check-in, monumento a Strauss, cena |
+| 2 | Museos de música | Haus der Musik (Seilerstätte 30) y Mozarthaus (Domgasse 5) | Salas interactivas y casa de Mozart |
+| 3 | Naschmarkt + Musikverein | Naschmarkt / Musikvereinsplatz 1 | Mercado, Ring y concierto de violín y piano |
+| 4 | Schönbrunn | Schönbrunner Schloßstraße 47 | Palacio y concierto Mozart & Strauss |
+| 5 | Zentralfriedhof + Prater | Simmeringer Hauptstraße 234 / Riesenradplatz 1 | Tumbas honoríficas y Riesenrad |
+| 6 | Konzerthaus + cena | Lothringerstraße 20 / `[restaurante]` | Recital de piano y cena en el mejor restaurante |
+| 7 | Regreso | Aeropuerto de Viena | Partituras, souvenirs y vuelo |
+
+<!-- CAPTURA 13 -->
+
+### 3.5 Prestaciones demostradas
+
+| Prestación | Cómo la he demostrado |
+|---|---|
+| **Evento repetido con final** | «Práctica de piano/violín (30 min)»: se repite cada día y termina el 21/02/2027 |
+| **Invitado que responde** | `[compañero/a]` invitado/a al concierto del Musikverein y ha respondido «Sí» |
+| **Recordatorio** | Notificación 1 día antes de cada concierto y 30 minutos antes del vuelo |
+
+<!-- CAPTURA 14 -->
+<!-- CAPTURA 15 -->
+<!-- CAPTURA 16 -->
+
+### 3.6 Lista de tareas (reservas y fechas límite)
+
+| Tarea | Fecha límite |
+|---|---|
+| Reservar vuelos ida y vuelta | 10/12/2026 |
+| Reservar alojamiento (cancelación gratuita) | 20/12/2026 |
+| Comprar entradas Musikverein | 15/01/2027 |
+| Comprar entradas Schönbrunn | 15/01/2027 |
+| Comprar entradas Konzerthaus | 15/01/2027 |
+| Reservar mesa en el restaurante `[nombre]` | 01/02/2027 |
+| Contratar seguro de viaje | 08/02/2027 |
+
+<!-- CAPTURA 17 -->
+
+### 3.7 Calendario compartido
+
+Calendario compartido con `[compañero/a]` con el permiso **«Ver todos los detalles del evento»**.
+
+<!-- CAPTURA 18 -->
+
+---
+
+## Fase 4: Permisos y pruebas
+
+### 4.1 Revisión de permisos
+
+| Recurso | Quién tiene acceso | Permiso |
+|---|---|---|
+| Hoja de cálculo | Profesorado (correos concretos) | Lector |
+| Calendario | `[compañero/a]` | Ver todos los detalles |
+
+Se han eliminado los permisos que no hacían falta.
+
+<!-- CAPTURA 19 -->
+<!-- CAPTURA 20 -->
+
+### 4.2 Verificación en dos pasos
+
+Activa en mi cuenta (myaccount.google.com → Seguridad → Verificación en dos pasos).
+
+<!-- CAPTURA 21 -->
+
+### 4.3 Lista de pruebas del calendario
+
+| # | Prueba | Resultado esperado | ¿OK? |
+|---|---|---|---|
+| 1 | Evento repetido | Se repite cada día y termina el 21/02/2027 | ⬜ |
+| 2 | Invitado | El compañero recibe la invitación | ⬜ |
+| 3 | Respuesta del invitado | Aparece «Sí» en mi evento | ⬜ |
+| 4 | Recordatorio | Salta la notificación a la hora indicada | ⬜ |
+| 5 | Tareas | Las 7 tareas tienen fecha límite | ⬜ |
+| 6 | Permiso del calendario | El compañero ve los detalles de los eventos | ⬜ |
+| 7 | Permiso de la hoja | El profesorado solo puede ver (no editar) | ⬜ |
+| 8 | Ruta | Tiene 7 días y vuelve al punto de salida | ⬜ |
+| 9 | Presupuesto | El total no pasa de 1.500 € | ⬜ |
+| 10 | Celda `IF` | Muestra «Dentro del presupuesto» | ⬜ |
+
+---
+
+## ❓ Pregunta: compartir con «cualquiera que tenga el enlace» o con personas concretas
+
+- **Cualquiera con el enlace:** cualquier persona que tenga la URL puede abrir el documento sin identificarse, y el enlace se puede reenviar sin que yo lo sepa.
+- **Personas concretas:** solo entran las cuentas que he añadido, tienen que iniciar sesión, puedo dar un permiso distinto a cada una y puedo revocarlo en cualquier momento.
+
+**He elegido personas concretas** (los correos del profesorado) con permiso de **Lector**, por el principio de mínimo privilegio. La hoja contiene datos de mi viaje y de mi presupuesto, y solo quien debe evaluarla tiene que verla.
+
+---
+
+## ✅ Cómo sé que lo he hecho bien
+
+- [ ] La etiqueta `institut` es verde y los cinco filtros clasifican un mensaje de prueba.
+- [ ] Un mensaje enviado de un compte al otro llega con la etiqueta correcta.
+- [ ] En el original, SPF, DKIM y DMARC aparecen en PASS.
+- [ ] El presupuesto no pasa de 1.500 € y la celda `IF` lo confirma.
+- [ ] El calendario tiene un evento por día y una repetición que termina.
+- [ ] El compañero ve el calendario con detalles; el profesorado ve la hoja solo para leer.
+- [ ] La ruta tiene al menos 7 días y vuelve al punto de salida.
