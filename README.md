@@ -79,11 +79,24 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/978e0a75-f616-4b39-a905-101ad8cf8541" />
 
 ### 1.3.3 Etiqueta Ruben Importante
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 211901" src="https://github.com/user-attachments/assets/e6bee7c3-7b55-4d99-9569-e0bc4f9e95f0" />
 
-### 1.3.3 Etiqueta Caridad Importante
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 211916" src="https://github.com/user-attachments/assets/658829b2-cc2b-44a3-86ff-4cb511f76909" />
 
-### 1.3.3 Etiqueta Daniel "Se Destaca"
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 211916" src="https://github.com/user-attachments/assets/034c95ee-3b37-49e2-9c6c-ba55bb2174de" />
 
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 211939" src="https://github.com/user-attachments/assets/facdb6e2-6c00-4dfe-bed2-7f05e4029009" />
+
+### 1.3.4 Etiqueta Caridad Importante
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 211957" src="https://github.com/user-attachments/assets/fde2e1ff-3879-4546-b1f4-891a4f437b21" />
+
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212022" src="https://github.com/user-attachments/assets/2c64c1a1-6b51-4cb2-8ced-9b81b71bd18d" />
+
+### 1.3.5 Etiqueta Daniel "Se Destaca"
+
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/c1bf803e-3604-4a53-b7b8-8407f98378ab" />
+
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/d9bfcd0e-74ff-493b-b844-4ca9aa8c2936" />
 
 
 ### 1.4 Los cinco filtros
@@ -96,7 +109,7 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 | 4 | De: caridadcastillo@elpuig.xeill.net | Marcar como **importante** |
 | 5 | De: dmartin@elpuig.xeill.net | **Destacar** con estrella |
 
-<!-- CAPTURA 2 -->
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212125" src="https://github.com/user-attachments/assets/2451fbea-eb7c-4d75-ad6c-34cb2585f5dd" />
 
 ### 1.5 Respuesta automática de vacaciones
 
