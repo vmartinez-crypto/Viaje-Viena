@@ -195,21 +195,6 @@ En un mensaje recibido: ⋮ → **Mostrar original**. Arriba aparece el resultad
 | **DKIM** | Firma digital del mensaje. El receptor la verifica con la clave pública publicada en el DNS y así sabe que el correo no se ha modificado y viene del dominio. |
 | **DMARC** | Política que dice qué hacer si SPF o DKIM fallan (`none`, `quarantine` o `reject`) y a dónde enviar los informes. |
 
-Ejemplo de cómo son estos registros TXT en el DNS (dominio ficticio):
-
-
-example.com.                      IN TXT "v=spf1 include:_spf.google.com ~all"
-selector._domainkey.example.com.  IN TXT "v=DKIM1; k=rsa; p=<clave-publica>"
-_dmarc.example.com.               IN TXT "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
-
-
-Comandos opcionales para consultarlos desde la terminal:
-
-
-dig TXT example.com +short
-dig TXT _dmarc.example.com +short
-
-
 
 
 ### 2.4 Lista de pruebas del correo
