@@ -19,8 +19,8 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 
 | Recurso | Enlace |
 |---|---|
-| Ruta en Google Maps | Pendiente |
-| [Hoja de cálculo del presupuesto](https://docs.google.com/spreadsheets/d/1UFl-KY45ePPg-P7zQiCmPO3EVUHKAYCI/edit?gid=1994094975#gid=1994094975)
+| Ruta en Google Maps | [Viaje Viena](https://www.google.com/maps/d/viewer?mid=1m1o5Xij_xSHnjIo8QsJC5gtwpEBKlr4) |
+| Hoja de cálculo del presupuesto | Pendiente |
 | Calendario `CALENDARI_VICTOR_MARTINEZ_BARBUDO` | Pendiente |
 
 ---
@@ -174,9 +174,12 @@ dig TXT _dmarc.example.com +short
 
 Ruta de 7 días con transporte y paradas, ida y vuelta desde Santa Coloma de Gramenet.
 
-**Enlace a la ruta:** pendiente
+**[Enlace a la ruta](https://www.google.com/maps/d/viewer?mid=1m1o5Xij_xSHnjIo8QsJC5gtwpEBKlr4)** (cualquiera con el enlace puede verla)
 
-<!-- CAPTURA 9 -->
+![Ruta completa Barcelona - Viena](capturas/mapa-ruta.png)
+![Paradas y trayectos en Viena](capturas/mapa-viena.png)
+![Trayecto de casa al aeropuerto](capturas/mapa-barcelona.png)
+![Mapa abierto en incógnito](capturas/mapa-incognito.png)
 
 ### 3.3 Presupuesto en Google Sheets
 
@@ -294,7 +297,7 @@ Aun así, es una medida recomendable: si alguien consigue la contraseña, no pue
 | 5 | Tareas | Las 7 tareas tienen fecha límite | Pendiente |
 | 6 | Permiso del calendario | El compañero ve los detalles de los eventos | Pendiente |
 | 7 | Permiso de la hoja | El profesorado solo puede ver (no editar) | Pendiente |
-| 8 | Ruta | Tiene 7 días y vuelve al punto de salida | Pendiente |
+| 8 | Ruta | Tiene 7 días y vuelve al punto de salida | Correcto: días 1 a 7, con salida y regreso en Santa Coloma; en incógnito se ve sin iniciar sesión |
 | 9 | Presupuesto | El total no pasa de 1.500 € | Pendiente |
 | 10 | Celda `IF` | Muestra «Dentro del presupuesto» | Pendiente |
 
@@ -318,3 +321,5 @@ Aun así, es una medida recomendable: si alguien consigue la contraseña, no pue
 - [ ] El calendario tiene un evento por día y una repetición que termina.
 - [ ] El compañero ve el calendario con detalles; el profesorado ve la hoja solo para leer.
 - [ ] La ruta tiene al menos 7 días y vuelve al punto de salida.
+
+
