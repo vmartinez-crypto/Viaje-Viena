@@ -61,23 +61,32 @@ En el siguiente desplegable que nos aparecerá en pantalla, deberemos marcar las
 
 
 ### 1.3.2 Etiqueta `institut` (verde)
-
+Le damos al engranaje de la parte superior derecha al lado de nuestro perfil. En el desplegable que nos aparece en pantalla, le damos a "Mostra tota la configuració" 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/5059cbfa-e938-43ba-a030-64e5160f293f" />
 
+En la pestaña de configuración, iremos al subapartado de dice "Filtres i adreces bloquejades"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/b46a4581-e4ac-4cc9-8c0b-be32f586f2dd" />
 
+Haremos clic en el botón de "Crea un filtre"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/ccfc0a9a-0778-471d-a34a-436f23812c6c" />
 
+En el nuevo desplegable, en el apartado de "Conté les paraules" pondremos "puig" y le daremos a "Crea un filtre"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/2864c863-3a50-4cd8-bdf1-c2ee2e5d7e2e" />
 
+Tendremos que crear una etiqueta en el seleccionable de "Aplica l'etiqueta". 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/a797a4bf-d0f7-4dde-94ad-12d6878e510e" />
 
+Escribiremos el nombre de nuestro filtro, en este caso "Institut"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/47ff3615-64ff-4739-8076-054fb6023d5f" />
 
+Tendremos que asegurarnos que las siguientes opciones están marcadas: "Aplica l'etiqueta: Institut", "Marca sempre com a important". "Aplica també a converses coincidents" y le daremos a "Actualitza el filtre"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/404eb65e-5f06-4119-91d3-003b466a4b2f" />
 
+En la columna de la izquierda, aparecerán nuestras dos etiquetas, `Institut` y `publicitat`. Al darle a los 3 puntos de la opción de `Institut`, nos saldra un desplegable.
+Seleccionas la opción de "Color de l'etiqueta" y le aplicaremos el color **Verde**
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/63f017cc-cea8-46a1-8cc2-14f838b39184" />
 
+Y así es como se deberían ver nuestros correos del instituto, con la etiqueta verde de `Institut`
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/978e0a75-f616-4b39-a905-101ad8cf8541" />
 
 ### 1.3.3 Etiqueta Ruben Importante
