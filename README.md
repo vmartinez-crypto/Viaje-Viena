@@ -38,6 +38,7 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 | Google Drive | Almacenamiento y compartición de archivos | Todo tipo de usuarios |
 | Google Tasks | Listas de tareas con fechas límite | Quien organiza proyectos o viajes |
 
+
 ### 1.2 Diferencia entre IMAP y POP3
 
 1. **POP3** descarga los correos al dispositivo y normalmente los borra del servidor.
@@ -47,7 +48,8 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 5. IMAP es mejor si usas varios dispositivos; POP3 solo si quieres guardar el correo en local.
 
 
-### 1.3.2 Etiqueta Publicitat
+
+### 1.3.1 Etiqueta Publicitat
 
 <img width="2047" height="1151" alt="Screenshot 2026-12-03 194839" src="https://github.com/user-attachments/assets/9d222f08-da87-448b-817c-b8d96da1d3f6" />
 
@@ -56,7 +58,7 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 194642" src="https://github.com/user-attachments/assets/108bd717-50b3-4322-89df-26a02aa4973f" />
 
 
-### 1.3.1 Etiqueta `institut` (verde)
+### 1.3.2 Etiqueta `institut` (verde)
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/5059cbfa-e938-43ba-a030-64e5160f293f" />
 
@@ -75,6 +77,13 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/63f017cc-cea8-46a1-8cc2-14f838b39184" />
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/978e0a75-f616-4b39-a905-101ad8cf8541" />
+
+### 1.3.3 Etiqueta Ruben Importante
+
+### 1.3.3 Etiqueta Caridad Importante
+
+### 1.3.3 Etiqueta Daniel "Se Destaca"
+
 
 
 ### 1.4 Los cinco filtros
