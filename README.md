@@ -113,7 +113,7 @@ Configuración → **Reenvío y correo POP/IMAP** → Acceso IMAP: **Habilitar**
 | SMTP (salida) | `smtp.gmail.com` | 465 / 587 | SSL/TLS / STARTTLS |
 
 ### 2.2 Prueba entre dos cuentas
-
+A(Daniel Martin) B(Yo)
 1. Dos sesiones abiertas (dos perfiles de navegador o una ventana de incógnito).
 2. Envío un mensaje de la cuenta A a la cuenta B (con la palabra `puig` para activar el filtro).
 3. El mensaje llega a B con la etiqueta **institut**.
