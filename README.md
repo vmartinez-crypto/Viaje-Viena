@@ -20,7 +20,7 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 | Recurso | Enlace |
 |---|---|
 | Ruta en Google Maps | Pendiente |
-| Hoja de cálculo del presupuesto | Pendiente |
+| [Hoja de cálculo del presupuesto](https://docs.google.com/spreadsheets/d/1UFl-KY45ePPg-P7zQiCmPO3EVUHKAYCI/edit?gid=1994094975#gid=1994094975)
 | Calendario `CALENDARI_VICTOR_MARTINEZ_BARBUDO` | Pendiente |
 
 ---
