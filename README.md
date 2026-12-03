@@ -242,12 +242,12 @@ Ruta de 7 días con transporte y paradas, ida y vuelta desde Santa Coloma de Gra
 
 **[Enlace a la ruta](https://www.google.com/maps/d/viewer?mid=1m1o5Xij_xSHnjIo8QsJC5gtwpEBKlr4)** (cualquiera con el enlace puede verla)
 
-![Ruta completa Barcelona - Viena](capturas/mapa-ruta.png)
-![Paradas y trayectos en Viena](capturas/mapa-viena.png)
-![Trayecto de casa al aeropuerto](capturas/mapa-barcelona.png)
-![Mapa abierto en incógnito](capturas/mapa-incognito.png)
+![Ruta completa Barcelona - Viena](<img width="2560" height="1440" alt="Screenshot 2026-12-03 185947" src="https://github.com/user-attachments/assets/adf5ae5f-3873-4e56-9f8f-de3aad477432" />)
+![Paradas y trayectos en Viena](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190058" src="https://github.com/user-attachments/assets/ad4eb3e8-bd6d-427a-8cb3-ad858f5d4339" />)
+![Trayecto de casa al aeropuerto](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190123" src="https://github.com/user-attachments/assets/4e1e8621-1518-43b6-94fd-9318403f2151" />)
+![Mapa abierto en incógnito](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190222" src="https://github.com/user-attachments/assets/4cfc713a-5080-49eb-b736-ca1a35bd2844" />)
 
-### 3.3 Presupuesto en Google Sheets
+### 3.3 Presupuesto en [Google Sheets](https://docs.google.com/spreadsheets/d/1UFl-KY45ePPg-P7zQiCmPO3EVUHKAYCI/edit?gid=1994094975#gid=1994094975)
 
 | Categoría | Detalle | Total |
 |---|---|---|
@@ -262,21 +262,21 @@ Cada fila se calcula con `=C2*D2`, los subtotales con `SUMIF` y el total con `=S
 
 > Los importes son estimaciones de precios medios.
 
-**La función `IF` en una línea:** tiene tres partes: una condición, qué pasa si es cierta y qué pasa si no. Aquí comprueba si el total (E21) cabe en el máximo de 1.500 € (E22).
+**La función `IF` en una línea:** tiene tres partes: una condición, qué pasa si es cierta y qué pasa si no. Aquí comprueba si el total (E21) cabe en el máximo de 1.500 €.
 
 ```
-=IF(E21<=E22; "Dentro del presupuesto"; "T'has passat")
+=IF(E21<1500; "Dentro del presupuesto"; "T'has passat")
 ```
 
 En las configuraciones en español/catalán el separador de argumentos es el punto y coma (`;`); en inglés es la coma.
 
 La hoja se compartirá con el profesorado con permiso de **Lector**.
 
-**Enlace a la hoja:** pendiente
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/aee96374-e598-4a5a-bf4f-a3b3af1125f3" />
 
-<!-- CAPTURA 10 -->
-<!-- CAPTURA 11 -->
-<!-- CAPTURA 12 -->
+<img width="1057" height="77" alt="Screenshot 2026-12-04 004858" src="https://github.com/user-attachments/assets/3c51aa05-306c-4453-948a-b23f3831b8b3" />
+
+
 
 ### 3.4 Calendario `CALENDARI_VICTOR_MARTINEZ_BARBUDO`
 
@@ -294,7 +294,8 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 | 6 | Konzerthaus + cena | Lothringerstraße 20 / Fabios, Tuchlauben | Recital de piano y cena italiana |
 | 7 | Regreso | Aeropuerto de Viena | Partituras, souvenirs y vuelo |
 
-<!-- CAPTURA 13 -->
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/761e5f7c-0128-4e13-9903-433afaf25441" />
+
 
 ### 3.5 Prestaciones (pendientes de demostrar)
 
@@ -324,11 +325,21 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 
 ### 3.7 Calendario compartido
 
-**Pendiente:** compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el permiso **«Ver todos los detalles del evento»**.
+Compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el permiso **«Ver todos los detalles del evento»**.
 
-<!-- CAPTURA 18 -->
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/eebf16bb-082d-433b-a69a-a434725b8d45" />
+
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 005317" src="https://github.com/user-attachments/assets/988be59a-c4f8-44ce-a096-1c25e478a2f9" />
+
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 005353" src="https://github.com/user-attachments/assets/6a717066-7733-419c-a439-d27efcbbe903" />
+
+
+**Captura de lo que ve Daniel en su Calendario**
+
 
 ---
+
+
 
 ## Fase 4: Permisos y pruebas
 
@@ -336,21 +347,16 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 
 | Recurso | Quién tiene acceso | Permiso |
 |---|---|---|
-| Hoja de cálculo | rusben@elpuig.xeill.net, caridadcastillo@elpuig.xeill.net | Lector (pendiente) |
-| Calendario | dmartin@elpuig.xeill.net | Ver todos los detalles (pendiente) |
+| Hoja de cálculo | rusben@elpuig.xeill.net, caridadcastillo@elpuig.xeill.net | Lector |
+| Calendario | dmartin@elpuig.xeill.net | Ver todos los detalles |
 
-Revisión de permisos sobrantes: pendiente.
 
-<!-- CAPTURA 19 -->
-<!-- CAPTURA 20 -->
 
 ### 4.2 Verificación en dos pasos
 
-**Desactivada.** No la he activado porque no quiero depender del móvil cada vez que inicio sesión.
 
-Aun así, es una medida recomendable: si alguien consigue la contraseña, no puede entrar sin el segundo factor. Se revisa en myaccount.google.com → Seguridad → Verificación en dos pasos.
 
-<!-- CAPTURA 21 -->
+
 
 ### 4.3 Lista de pruebas del calendario
 
