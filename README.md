@@ -46,11 +46,29 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 4. Con POP3, cada dispositivo guarda su propia copia y no se sincronizan los cambios.
 5. IMAP es mejor si usas varios dispositivos; POP3 solo si quieres guardar el correo en local.
 
-### 1.3 Etiqueta `institut` (verde)
+### 1.3.1 Etiqueta `institut` (verde)
 
-Gmail → Configuración ⚙️ → Ver toda la configuración → **Etiquetas** → Crear etiqueta nueva → `institut` → color **verde**.
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/5059cbfa-e938-43ba-a030-64e5160f293f" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/b46a4581-e4ac-4cc9-8c0b-be32f586f2dd" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/ccfc0a9a-0778-471d-a34a-436f23812c6c" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/2864c863-3a50-4cd8-bdf1-c2ee2e5d7e2e" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/a797a4bf-d0f7-4dde-94ad-12d6878e510e" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/47ff3615-64ff-4739-8076-054fb6023d5f" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/404eb65e-5f06-4119-91d3-003b466a4b2f" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/63f017cc-cea8-46a1-8cc2-14f838b39184" />
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/978e0a75-f616-4b39-a905-101ad8cf8541" />
+
 
 <!-- CAPTURA 1 -->
+### 1.3.2 Etiqueta Publicitat
 
 ### 1.4 Los cinco filtros
 
