@@ -114,7 +114,7 @@ En el apartado "De:" esta vez pondremos el correo de la profesora [Cari](caridad
 Volveremos a marcar las mismas opciones del correo de `Rusben`
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212022" src="https://github.com/user-attachments/assets/2c64c1a1-6b51-4cb2-8ced-9b81b71bd18d" />
 
-### 1.3.5 Etiqueta Daniel "Se Destaca"
+### 1.3.5 Etiqueta Daniel "Se Destaca" y "Institut"
 Yo he considerado que la etiqueta "puig" y "institut" eran lo mismo, asi que he decidido hacer una personalizada para que los mensajes de mi compañero
 Daniel se destaquen siempre.
 
@@ -122,8 +122,9 @@ En el apartado de filtros, volveremos a crear otro. En este caso, en el apartado
 y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/c1bf803e-3604-4a53-b7b8-8407f98378ab" />
 
+En el siguiente apartado, aplicaremos la etiqueta "Institut" y pondremos la opción "Destaca"
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212118" src="https://github.com/user-attachments/assets/8c86e565-c1fb-41cf-af1e-beba8071217b" />
 
-<img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/d9bfcd0e-74ff-493b-b844-4ca9aa8c2936" />
 
 
 ### 1.4 Los cinco filtros
@@ -138,6 +139,7 @@ y le daremos a "Crea un filtre"
 
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212125" src="https://github.com/user-attachments/assets/2451fbea-eb7c-4d75-ad6c-34cb2585f5dd" />
 
+
 ### 1.5 Respuesta automática de vacaciones
 
 Configuración → General → **Respuesta automática de vacaciones** → Activada.
@@ -146,6 +148,9 @@ Asunto/mensaje: **«Estic de vacances!»**
 <!-- CAPTURA 3 -->
 
 ---
+
+
+
 
 ## Fase 2: Comprobar el acceso
 
@@ -192,37 +197,39 @@ En un mensaje recibido: ⋮ → **Mostrar original**. Arriba aparece el resultad
 
 Ejemplo de cómo son estos registros TXT en el DNS (dominio ficticio):
 
-```dns
+
 example.com.                      IN TXT "v=spf1 include:_spf.google.com ~all"
 selector._domainkey.example.com.  IN TXT "v=DKIM1; k=rsa; p=<clave-publica>"
 _dmarc.example.com.               IN TXT "v=DMARC1; p=none; rua=mailto:dmarc@example.com"
-```
+
 
 Comandos opcionales para consultarlos desde la terminal:
 
-```bash
+
 dig TXT example.com +short
 dig TXT _dmarc.example.com +short
-```
 
-<!-- CAPTURA 8 -->
+
+
 
 ### 2.4 Lista de pruebas del correo
 
 | # | Prueba | Resultado esperado | Resultado obtenido |
 |---|---|---|---|
-| 1 | Enviar correo con la palabra `puig` | Llega con etiqueta `institut` | Pendiente |
-| 2 | Enviar correo con la palabra `publicitat` | Va a `promocions` sin pasar por la bandeja de entrada | Probado; resultado por anotar |
-| 3 | Enviar correo de rusben@elpuig.xeill.net | Se marca como importante | Pendiente |
-| 4 | Enviar correo de caridadcastillo@elpuig.xeill.net | Se marca como importante | Pendiente |
-| 5 | Correo de dmartin@elpuig.xeill.net | Se destaca con estrella | Pendiente |
-| 6 | Etiqueta `institut` | Se ve en verde | Pendiente |
-| 7 | Respuesta automática activa | El remitente recibe «Estic de vacances!» | Pendiente |
-| 8 | Responder un mensaje | La respuesta llega a la otra cuenta | Pendiente |
-| 9 | Acceso IMAP | Aparece habilitado | Pendiente |
-| 10 | Mostrar original | Se ve el resultado de SPF, DKIM y DMARC | Pendiente |
+| 1 | Enviar correo con la palabra `puig` | Llega con etiqueta `institut` | Comprobado |
+| 2 | Enviar correo con la palabra `publicitat` | Va a `promocions` sin pasar por la bandeja de entrada | Comprobado |
+| 3 | Enviar correo de rusben@elpuig.xeill.net | Se marca como importante | Comprobado |
+| 4 | Enviar correo de caridadcastillo@elpuig.xeill.net | Se marca como importante | Comprobado |
+| 5 | Correo de dmartin@elpuig.xeill.net | Se destaca con estrella | Comprobado |
+| 6 | Etiqueta `institut` | Se ve en verde | Comprobado |
+| 7 | Respuesta automática activa | El remitente recibe «Estic de vacances!» | Comprobado |
+| 8 | Responder un mensaje | La respuesta llega a la otra cuenta | Comprobado |
+| 9 | Acceso IMAP | Aparece habilitado | Comprobado |
+| 10 | Mostrar original | Se ve el resultado de SPF, DKIM y DMARC | Comprobado |
 
----
+
+
+
 
 ## Fase 3: El viaje
 
