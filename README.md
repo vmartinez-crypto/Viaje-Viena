@@ -50,18 +50,22 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 
 
 ### 1.3.1 Etiqueta Publicitat
+
 En el menú de inicio, hay un desplegable con forma de deslizables al lado derecho de la barra de búsqueda, le daremos
 <img width="2047" height="1151" alt="Screenshot 2026-12-03 194839" src="https://github.com/user-attachments/assets/9d222f08-da87-448b-817c-b8d96da1d3f6" />
 
 En "Conté les paraules" Pondremos "Publicitat" y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 194612" src="https://github.com/user-attachments/assets/92ff3916-5fb7-4e96-9a2f-55c7f4cb8b46" />
 
-En el siguiente desplegable que nos aparecerá en pantalla, deberemos marcar las siguientes opciones: "Omet de la safata d'entrada (Arxiva-ho)", "Aplica la etiqueta Publicitat" y "Aplica també a converses coincidents"
+En el siguiente desplegable que nos aparecerá en pantalla, deberemos marcar las siguientes opciones:
+"Omet de la safata d'entrada (Arxiva-ho)", "Aplica la etiqueta Publicitat" y "Aplica també a converses coincidents"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 194642" src="https://github.com/user-attachments/assets/108bd717-50b3-4322-89df-26a02aa4973f" />
 
 
 ### 1.3.2 Etiqueta `institut` (verde)
-Le damos al engranaje de la parte superior derecha al lado de nuestro perfil. En el desplegable que nos aparece en pantalla, le damos a "Mostra tota la configuració" 
+
+Le damos al engranaje de la parte superior derecha al lado de nuestro perfil.
+En el desplegable que nos aparece en pantalla, le damos a "Mostra tota la configuració" 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/5059cbfa-e938-43ba-a030-64e5160f293f" />
 
 En la pestaña de configuración, iremos al subapartado de dice "Filtres i adreces bloquejades"
@@ -79,7 +83,8 @@ Tendremos que crear una etiqueta en el seleccionable de "Aplica l'etiqueta".
 Escribiremos el nombre de nuestro filtro, en este caso "Institut"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/47ff3615-64ff-4739-8076-054fb6023d5f" />
 
-Tendremos que asegurarnos que las siguientes opciones están marcadas: "Aplica l'etiqueta: Institut", "Marca sempre com a important". "Aplica també a converses coincidents" y le daremos a "Actualitza el filtre"
+Tendremos que asegurarnos que las siguientes opciones están marcadas: 
+"Aplica l'etiqueta: Institut", "Marca sempre com a important". "Aplica també a converses coincidents" y le daremos a "Actualitza el filtre"
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/404eb65e-5f06-4119-91d3-003b466a4b2f" />
 
 En la columna de la izquierda, aparecerán nuestras dos etiquetas, `Institut` y `publicitat`. Al darle a los 3 puntos de la opción de `Institut`, nos saldra un desplegable.
@@ -90,22 +95,33 @@ Y así es como se deberían ver nuestros correos del instituto, con la etiqueta 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/978e0a75-f616-4b39-a905-101ad8cf8541" />
 
 ### 1.3.3 Etiqueta Ruben Importante
+
+En el apartado de "Filtres i adreces bloquejades", le crearemos otro filtro.
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211901" src="https://github.com/user-attachments/assets/e6bee7c3-7b55-4d99-9569-e0bc4f9e95f0" />
 
+Esta vez, pondremos en el apartado "De:" el correo de nuestro querido profe [Rusben](rusben@elpuig.xeill.net) y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211916" src="https://github.com/user-attachments/assets/658829b2-cc2b-44a3-86ff-4cb511f76909" />
 
-<img width="2560" height="1440" alt="Screenshot 2026-12-03 211916" src="https://github.com/user-attachments/assets/034c95ee-3b37-49e2-9c6c-ba55bb2174de" />
-
+Marcaremos las siguientes opciones: 
+"Aplica l'etiqueta: Institut", "Marca sempre com a important", "Aplica també a converses coincidents" y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211939" src="https://github.com/user-attachments/assets/facdb6e2-6c00-4dfe-bed2-7f05e4029009" />
 
 ### 1.3.4 Etiqueta Caridad Importante
+Volveremos a crear otro filtro en el mismo apartado de filtros.
+En el apartado "De:" esta vez pondremos el correo de la profesora [Cari](caridadcastillo@elpuig.xeill.net)
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211957" src="https://github.com/user-attachments/assets/fde2e1ff-3879-4546-b1f4-891a4f437b21" />
 
+Volveremos a marcar las mismas opciones del correo de `Rusben`
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212022" src="https://github.com/user-attachments/assets/2c64c1a1-6b51-4cb2-8ced-9b81b71bd18d" />
 
 ### 1.3.5 Etiqueta Daniel "Se Destaca"
+Yo he considerado que la etiqueta "puig" y "institut" eran lo mismo, asi que he decidido hacer una personalizada para que los mensajes de mi compañero
+Daniel se destaquen siempre.
 
+En el apartado de filtros, volveremos a crear otro. En este caso, en el apartado "De:" pondremos el correo de quien queramos, en mi caso [Daniel](dmartin@elpuig.xeill.net)
+y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/c1bf803e-3604-4a53-b7b8-8407f98378ab" />
+
 
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/d9bfcd0e-74ff-493b-b844-4ca9aa8c2936" />
 
