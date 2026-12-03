@@ -50,11 +50,13 @@ Viaje de **7 días a Viena (Austria)** con enfoque **70 % música (piano y viol�
 
 
 ### 1.3.1 Etiqueta Publicitat
-
+En el menú de inicio, hay un desplegable con forma de deslizables al lado derecho de la barra de búsqueda, le daremos
 <img width="2047" height="1151" alt="Screenshot 2026-12-03 194839" src="https://github.com/user-attachments/assets/9d222f08-da87-448b-817c-b8d96da1d3f6" />
 
+En "Conté les paraules" Pondremos "Publicitat" y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 194612" src="https://github.com/user-attachments/assets/92ff3916-5fb7-4e96-9a2f-55c7f4cb8b46" />
 
+En el siguiente desplegable que nos aparecerá en pantalla, deberemos marcar las siguientes opciones: "Omet de la safata d'entrada (Arxiva-ho)", "Aplica la etiqueta Publicitat" y "Aplica també a converses coincidents"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 194642" src="https://github.com/user-attachments/assets/108bd717-50b3-4322-89df-26a02aa4973f" />
 
 
