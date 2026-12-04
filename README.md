@@ -99,7 +99,7 @@ Y así es como se deberían ver nuestros correos del instituto, con la etiqueta 
 En el apartado de "Filtres i adreces bloquejades", le crearemos otro filtro.
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211901" src="https://github.com/user-attachments/assets/e6bee7c3-7b55-4d99-9569-e0bc4f9e95f0" />
 
-Esta vez, pondremos en el apartado "De:" el correo de nuestro querido profe [Rusben](rusben@elpuig.xeill.net) y le daremos a "Crea un filtre"
+Esta vez, pondremos en el apartado "De:" el correo de nuestro querido profe Rusben y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211916" src="https://github.com/user-attachments/assets/658829b2-cc2b-44a3-86ff-4cb511f76909" />
 
 Marcaremos las siguientes opciones: 
@@ -108,7 +108,7 @@ Marcaremos las siguientes opciones:
 
 ### 1.3.4 Etiqueta Caridad Importante
 Volveremos a crear otro filtro en el mismo apartado de filtros.
-En el apartado "De:" esta vez pondremos el correo de la profesora [Cari](caridadcastillo@elpuig.xeill.net)
+En el apartado "De:" esta vez pondremos el correo de la profesora Cari
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 211957" src="https://github.com/user-attachments/assets/fde2e1ff-3879-4546-b1f4-891a4f437b21" />
 
 Volveremos a marcar las mismas opciones del correo de `Rusben`
@@ -118,7 +118,7 @@ Volveremos a marcar las mismas opciones del correo de `Rusben`
 Yo he considerado que la etiqueta "puig" y "institut" eran lo mismo, asi que he decidido hacer una personalizada para que los mensajes de mi compañero
 Daniel se destaquen siempre.
 
-En el apartado de filtros, volveremos a crear otro. En este caso, en el apartado "De:" pondremos el correo de quien queramos, en mi caso [Daniel](dmartin@elpuig.xeill.net)
+En el apartado de filtros, volveremos a crear otro. En este caso, en el apartado "De:" pondremos el correo de quien queramos, en mi caso Daniel
 y le daremos a "Crea un filtre"
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 212050" src="https://github.com/user-attachments/assets/c1bf803e-3604-4a53-b7b8-8407f98378ab" />
 
@@ -289,7 +289,6 @@ La hoja se compartirá con el profesorado con permiso de **Lector**.
 
 ### 3.4 Calendario `CALENDARI_VICTOR_MARTINEZ_BARBUDO`
 
-**Estado:** pendiente de crear.
 
 Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un evento por día:
 
@@ -350,8 +349,13 @@ Compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el perm
 <img width="2560" height="1440" alt="Screenshot 2026-12-04 005353" src="https://github.com/user-attachments/assets/6a717066-7733-419c-a439-d27efcbbe903" />
 
 
-**Captura de lo que ve Daniel en su Calendario**
+**Al enviarlo, a Daniel le salen dos correos de invitación, el de invitación al calendario y el de invitación al concierto**
 
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-12-04 10-15-31" src="https://github.com/user-attachments/assets/46e844f3-f52c-4113-b7b6-308c383f5538" />
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-12-04 10-15-18" src="https://github.com/user-attachments/assets/6f684af4-5795-4a78-9fce-b2ee72417ab2" />
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-12-04 10-16-02" src="https://github.com/user-attachments/assets/318b6ae1-7402-4389-934d-0667a177e12d" />
 
 ---
 
@@ -396,11 +400,11 @@ Después de unos segundos de espera, te saldra esta ventana emergente diciendo s
 | 1 | Evento repetido | Se repite cada día y termina el 21/02/2027 | Comprobado|
 | 2 | Invitado | El compañero recibe la invitación | Comprobado |
 | 3 | Respuesta del invitado | Aparece «Sí» en mi evento | Comprobado |
-| 4 | Recordatorio | Salta la notificación a la hora indicada | Pendiente |
+| 4 | Recordatorio | Salta la notificación a la hora indicada | Pendiente (no se puede hacer, el evento es en Febrero del siguiente año) |
 | 5 | Tareas | Las 7 tareas tienen fecha límite | Comprobado |
 | 6 | Permiso del calendario | El compañero ve los detalles de los eventos | Comprobado |
 | 7 | Permiso de la hoja | El profesorado solo puede ver (no editar) | Comprobado |
-| 8 | Ruta | Tiene 7 días y vuelve al punto de salida | Correcto: días 1 a 7, con salida y regreso en Santa Coloma; en incógnito se ve sin iniciar sesión |
+| 8 | Ruta | Tiene 7 días y vuelve al punto de salida | Correcto: días 1 a 7, con salida y regreso en Santa Coloma, en incógnito se ve sin iniciar sesión |
 | 9 | Presupuesto | El total no pasa de 1.500 € | Comprobado |
 | 10 | Celda `IF` | Muestra «Dentro del presupuesto» | Comprobado |
 
