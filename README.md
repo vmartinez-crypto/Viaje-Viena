@@ -148,7 +148,11 @@ Ya en el, activarás la opción "Resposta automàtica activada" y pondrás el pl
 También tendrás que configurar el **Asunto** y el **Mensaje**
 <img width="2047" height="1151" alt="Screenshot 2026-12-03 212500" src="https://github.com/user-attachments/assets/366eed28-b922-45c7-9088-873d13702555" />
 
-  
+Este es el correo que veo yo:
+ <img width="2560" height="1440" alt="Screenshot 2026-12-04 020433" src="https://github.com/user-attachments/assets/875d4ec6-a224-4a28-ba9a-f545cbc43242" />
+Y este el que veo desde la otra cuenta:
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 020442" src="https://github.com/user-attachments/assets/2b7e01e3-9fee-4ecb-847f-3ed8ebda9a5a" />
+
 ---
 
 
@@ -173,11 +177,11 @@ A(Daniel Martin) B(Yo)
 1. Dos sesiones abiertas (dos perfiles de navegador o una ventana de incógnito).
 2. Envío un mensaje de la cuenta A a la cuenta B (con la palabra `puig` para activar el filtro).
 3. El mensaje llega a B con la etiqueta **institut**.
+ <img width="2047" height="396" alt="Screenshot 2026-12-04 021200" src="https://github.com/user-attachments/assets/e069f55c-99c8-494e-8693-03e57b988802" />
 4. B responde y la respuesta llega a A.
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/9355e991-637c-49e3-a1fb-9ddd1a6e07ea" />
 
-<!-- CAPTURA 5 -->
-<!-- CAPTURA 6 -->
-<!-- CAPTURA 7 -->
+
 
 ### 2.3 Cabeceras: SPF, DKIM y DMARC
 
