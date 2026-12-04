@@ -187,13 +187,17 @@ A(Daniel Martin) B(Yo)
 
 En un mensaje recibido: ⋮ → **Mostrar original**. Arriba aparece el resultado de cada comprobación.
 
-**Correo analizado:** pendiente
+SMX1B | el 03/12/2026 podran entrar més tard a l'institut 
+En un correo cualquiera, le daremos a los 3 puntitos y a la opción: "Mostra l'original"
+<img width="2047" height="653" alt="Screenshot 2026-12-04 021909" src="https://github.com/user-attachments/assets/346a8c32-888e-4cb5-9dbf-39e946df7f0d" />
+Nos saldrá la siguiente página.
+<img width="2047" height="1151" alt="Screenshot 2026-12-04 021836" src="https://github.com/user-attachments/assets/5c6d7a96-b2bc-4036-80ff-7e7424c81115" />
 
 | Comprobación | Resultado obtenido |
 |---|---|
-| SPF | Pendiente |
-| DKIM | Pendiente |
-| DMARC | Pendiente |
+| SPF | PASS |
+| DKIM | PASS |
+| DMARC | FAIL |
 
 | Registro | Qué dice |
 |---|---|
