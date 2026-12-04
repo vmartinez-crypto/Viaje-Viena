@@ -162,9 +162,8 @@ Y este el que veo desde la otra cuenta:
 
 ### 2.1 Acceso IMAP y parámetros de cada servicio
 
-Configuración → **Reenvío y correo POP/IMAP** → Acceso IMAP: **Habilitar**.
-
-<!-- CAPTURA 4 -->
+Por defecto ya me venía pre-activado, así que lo dejaré tal y como esta.
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/4da6b0b5-2056-4305-9580-eb732084d012" />
 
 | Servicio | Servidor | Puerto | Seguridad |
 |---|---|---|---|
@@ -337,6 +336,8 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 
 Compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el permiso **«Ver todos los detalles del evento»**.
 
+Mi evento que se repite cada día escogido, es una Práctica de Piano y Violín a las 8am y mi recordatorio lo pongo el 20 de Febrero
+para el siguiente evento: Recital de piano · Konzerthaus
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/eebf16bb-082d-433b-a69a-a434725b8d45" />
 
 <img width="2560" height="1440" alt="Screenshot 2026-12-04 005317" src="https://github.com/user-attachments/assets/988be59a-c4f8-44ce-a096-1c25e478a2f9" />
