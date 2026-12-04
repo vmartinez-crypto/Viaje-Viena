@@ -393,16 +393,16 @@ Después de unos segundos de espera, te saldra esta ventana emergente diciendo s
 
 | # | Prueba | Resultado esperado | Resultado obtenido |
 |---|---|---|---|
-| 1 | Evento repetido | Se repite cada día y termina el 21/02/2027 | Pendiente |
-| 2 | Invitado | El compañero recibe la invitación | Pendiente |
-| 3 | Respuesta del invitado | Aparece «Sí» en mi evento | Pendiente |
+| 1 | Evento repetido | Se repite cada día y termina el 21/02/2027 | Comprobado|
+| 2 | Invitado | El compañero recibe la invitación | Comprobado |
+| 3 | Respuesta del invitado | Aparece «Sí» en mi evento | Comprobado |
 | 4 | Recordatorio | Salta la notificación a la hora indicada | Pendiente |
-| 5 | Tareas | Las 7 tareas tienen fecha límite | Pendiente |
-| 6 | Permiso del calendario | El compañero ve los detalles de los eventos | Pendiente |
-| 7 | Permiso de la hoja | El profesorado solo puede ver (no editar) | Pendiente |
+| 5 | Tareas | Las 7 tareas tienen fecha límite | Comprobado |
+| 6 | Permiso del calendario | El compañero ve los detalles de los eventos | Comprobado |
+| 7 | Permiso de la hoja | El profesorado solo puede ver (no editar) | Comprobado |
 | 8 | Ruta | Tiene 7 días y vuelve al punto de salida | Correcto: días 1 a 7, con salida y regreso en Santa Coloma; en incógnito se ve sin iniciar sesión |
-| 9 | Presupuesto | El total no pasa de 1.500 € | Pendiente |
-| 10 | Celda `IF` | Muestra «Dentro del presupuesto» | Pendiente |
+| 9 | Presupuesto | El total no pasa de 1.500 € | Comprobado |
+| 10 | Celda `IF` | Muestra «Dentro del presupuesto» | Comprobado |
 
 ---
 
