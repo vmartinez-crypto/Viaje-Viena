@@ -313,10 +313,11 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 | **Evento repetido con final** | «Práctica de piano/violín (30 min)»: se repite cada día y termina el 21/02/2027 |
 | **Invitado que responde** | Invitar a Daniel Martin al concierto del Musikverein y que responda |
 | **Recordatorio** | Notificación 1 día antes de cada concierto y 30 minutos antes del vuelo |
-<img width="2560" height="1440" alt="Screenshot 2026-12-04 024926" src="https://github.com/user-attachments/assets/3217ac25-8999-4aaf-baff-a1eee1d25cee" />
-<img width="2560" height="1440" alt="Screenshot 2026-12-04 024726" src="https://github.com/user-attachments/assets/3d32118e-b8be-4f5d-8e9e-80d206f30ca3" />
-<img width="2560" height="1440" alt="Screenshot 2026-12-04 024842" src="https://github.com/user-attachments/assets/7f4cb0e2-f37b-4dbe-ae26-7b5aa17b129f" />
-<img width="2560" height="1440" alt="Screenshot 2026-12-04 024855" src="https://github.com/user-attachments/assets/da3280b6-937a-42d8-a0c8-bb9c9fb6994e" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 024726" src="https://github.com/user-attachments/assets/b3b66897-448c-47b1-8059-bf53e2ec2527" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 024842" src="https://github.com/user-attachments/assets/af9abd1d-5c70-40cf-a418-c449e5fd8087" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 024855" src="https://github.com/user-attachments/assets/08269019-2101-44dd-a7bc-da69bed1dcf6" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 024926" src="https://github.com/user-attachments/assets/4775ceff-bcba-4b6b-b3c8-ad20a4261a85" />
+
 
 
 <img width="2560" height="1440" alt="Screenshot 2026-12-04 023952" src="https://github.com/user-attachments/assets/9a228403-606e-4a32-ad56-e143777a105a" />
