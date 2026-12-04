@@ -251,10 +251,10 @@ Ruta de 7 días con transporte y paradas, ida y vuelta desde Santa Coloma de Gra
 
 **[Enlace a la ruta](https://www.google.com/maps/d/viewer?mid=1m1o5Xij_xSHnjIo8QsJC5gtwpEBKlr4)** (cualquiera con el enlace puede verla)
 
-![Ruta completa Barcelona - Viena](<img width="2560" height="1440" alt="Screenshot 2026-12-03 185947" src="https://github.com/user-attachments/assets/adf5ae5f-3873-4e56-9f8f-de3aad477432" />)
-![Paradas y trayectos en Viena](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190058" src="https://github.com/user-attachments/assets/ad4eb3e8-bd6d-427a-8cb3-ad858f5d4339" />)
-![Trayecto de casa al aeropuerto](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190123" src="https://github.com/user-attachments/assets/4e1e8621-1518-43b6-94fd-9318403f2151" />)
-![Mapa abierto en incógnito](<img width="2560" height="1440" alt="Screenshot 2026-12-03 190222" src="https://github.com/user-attachments/assets/4cfc713a-5080-49eb-b736-ca1a35bd2844" />)
+Ruta completa Barcelona - Viena <img width="2560" height="1440" alt="Screenshot 2026-12-03 185947" src="https://github.com/user-attachments/assets/adf5ae5f-3873-4e56-9f8f-de3aad477432" />)
+Paradas y trayectos en Viena <img width="2560" height="1440" alt="Screenshot 2026-12-03 190058" src="https://github.com/user-attachments/assets/ad4eb3e8-bd6d-427a-8cb3-ad858f5d4339" />)
+Trayecto de casa al aeropuerto <img width="2560" height="1440" alt="Screenshot 2026-12-03 190123" src="https://github.com/user-attachments/assets/4e1e8621-1518-43b6-94fd-9318403f2151" />)
+Mapa abierto en incógnito <img width="2560" height="1440" alt="Screenshot 2026-12-03 190222" src="https://github.com/user-attachments/assets/4cfc713a-5080-49eb-b736-ca1a35bd2844" />)
 
 ### 3.3 Presupuesto en [Google Sheets](https://docs.google.com/spreadsheets/d/1UFl-KY45ePPg-P7zQiCmPO3EVUHKAYCI/edit?gid=1994094975#gid=1994094975)
 
