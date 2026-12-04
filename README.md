@@ -306,7 +306,7 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/761e5f7c-0128-4e13-9903-433afaf25441" />
 
 
-### 3.5 Prestaciones (pendientes de demostrar)
+### 3.5 Prestaciones 
 
 | Prestación | Cómo la demostraré |
 |---|---|
@@ -336,8 +336,6 @@ Calendario con fecha de inicio (15/02/2027), fecha de final (21/02/2027) y un ev
 
 Compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el permiso **«Ver todos los detalles del evento»**.
 
-Mi evento que se repite cada día escogido, es una Práctica de Piano y Violín a las 8am y mi recordatorio lo pongo el 20 de Febrero
-para el siguiente evento: Recital de piano · Konzerthaus
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/eebf16bb-082d-433b-a69a-a434725b8d45" />
 
 <img width="2560" height="1440" alt="Screenshot 2026-12-04 005317" src="https://github.com/user-attachments/assets/988be59a-c4f8-44ce-a096-1c25e478a2f9" />
