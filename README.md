@@ -354,8 +354,23 @@ Compartir el calendario con Daniel Martin (dmartin@elpuig.xeill.net) con el perm
 
 ### 4.2 Verificación en dos pasos
 
+En nuestra pagina de [Google](google.com) le daremos a nuestro icono de perfil
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014524" src="https://github.com/user-attachments/assets/ce15c2de-8381-489d-8341-73fbab15d2e8" />
 
+Al salirnos este deplegable, le daremos a "Gestionar tu cuenta de Google"
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014603" src="https://github.com/user-attachments/assets/3b210d9e-e00a-41c5-a8fc-d8cd3d52d8d9" />
 
+Nos llevará a esta página, en la cual tendremos que acceder al apartado de "Seguretat i inici de sessió"
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014638" src="https://github.com/user-attachments/assets/0c5a3172-4fd0-4805-88ca-b81d4b48679f" />
+
+Dentro de ella entre otras opciones estará: "Verificació en dos passos", le daremos para acceder al siguiente paso.
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014645" src="https://github.com/user-attachments/assets/476d9306-35d6-4062-ab3d-c9c01b5e8767" />
+
+De nuevo, entre otras opciones sale "Activar la verificació en dos passos" en azul, le damos.
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014655" src="https://github.com/user-attachments/assets/58b67e8c-4793-47a8-a6cf-2bdd72a0f115" />
+
+Después de unos segundos de espera, te saldra esta ventana emergente diciendo si tu activación de la **Verifiación en dos pasos** ha sido correcta
+<img width="2560" height="1440" alt="Screenshot 2026-12-04 014701" src="https://github.com/user-attachments/assets/2a657073-3af3-46c0-9f71-fc7eaa44d950" />
 
 
 ### 4.3 Lista de pruebas del calendario
