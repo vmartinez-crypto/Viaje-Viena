@@ -141,12 +141,14 @@ En el siguiente apartado, aplicaremos la etiqueta "Institut" y pondremos la opci
 
 
 ### 1.5 Respuesta automática de vacaciones
+En el apartado de Configuración bajaremos en la pestaña "General" hasta encontrar "Resposta automàtica".
+<img width="2560" height="1440" alt="Screenshot 2026-12-03 212654" src="https://github.com/user-attachments/assets/c7e70425-888f-4d39-b728-257511f05bf8" />
 
-Configuración → General → **Respuesta automática de vacaciones** → Activada.
-Asunto/mensaje: **«Estic de vacances!»**
+Ya en el, activarás la opción "Resposta automàtica activada" y pondrás el plazo de días que quieres activos.
+También tendrás que configurar el **Asunto** y el **Mensaje**
+<img width="2047" height="1151" alt="Screenshot 2026-12-03 212500" src="https://github.com/user-attachments/assets/366eed28-b922-45c7-9088-873d13702555" />
 
-<!-- CAPTURA 3 -->
-
+  
 ---
 
 
